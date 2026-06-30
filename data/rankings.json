@@ -1,0 +1,1486 @@
+{
+  "publish_date": "2026-06-11",
+  "next_publish_date": "2026-07-20",
+  "window_end": "2026-07-20T10:59:59Z",
+  "fetched_at": "2026-06-25",
+  "team_count": 211,
+  "teams": {
+    "argentina": {
+      "name": "Argentina",
+      "rank": 1,
+      "prev_rank": 1,
+      "points": 1901.93,
+      "movement": 0
+    },
+    "france": {
+      "name": "France",
+      "rank": 2,
+      "prev_rank": 3,
+      "points": 1894.4,
+      "movement": 1
+    },
+    "spain": {
+      "name": "Spain",
+      "rank": 3,
+      "prev_rank": 2,
+      "points": 1864.32,
+      "movement": -1
+    },
+    "england": {
+      "name": "England",
+      "rank": 4,
+      "prev_rank": 4,
+      "points": 1829.82,
+      "movement": 0
+    },
+    "brazil": {
+      "name": "Brazil",
+      "rank": 5,
+      "prev_rank": 6,
+      "points": 1785.19,
+      "movement": 1
+    },
+    "morocco": {
+      "name": "Morocco",
+      "rank": 6,
+      "prev_rank": 7,
+      "points": 1776.4,
+      "movement": 1
+    },
+    "portugal": {
+      "name": "Portugal",
+      "rank": 7,
+      "prev_rank": 5,
+      "points": 1766.74,
+      "movement": -2
+    },
+    "netherlands": {
+      "name": "Netherlands",
+      "rank": 8,
+      "prev_rank": 8,
+      "points": 1764.4,
+      "movement": 0
+    },
+    "germany": {
+      "name": "Germany",
+      "rank": 9,
+      "prev_rank": 10,
+      "points": 1760.46,
+      "movement": 1
+    },
+    "mexico": {
+      "name": "Mexico",
+      "rank": 10,
+      "prev_rank": 14,
+      "points": 1736.01,
+      "movement": 4
+    },
+    "belgium": {
+      "name": "Belgium",
+      "rank": 11,
+      "prev_rank": 9,
+      "points": 1727.88,
+      "movement": -2
+    },
+    "colombia": {
+      "name": "Colombia",
+      "rank": 12,
+      "prev_rank": 13,
+      "points": 1727.42,
+      "movement": 1
+    },
+    "croatia": {
+      "name": "Croatia",
+      "rank": 13,
+      "prev_rank": 11,
+      "points": 1711.48,
+      "movement": -2
+    },
+    "usa": {
+      "name": "USA",
+      "rank": 14,
+      "prev_rank": 17,
+      "points": 1709.59,
+      "movement": 3
+    },
+    "italy": {
+      "name": "Italy",
+      "rank": 15,
+      "prev_rank": 12,
+      "points": 1704.73,
+      "movement": -3
+    },
+    "japan": {
+      "name": "Japan",
+      "rank": 16,
+      "prev_rank": 18,
+      "points": 1681.26,
+      "movement": 2
+    },
+    "switzerland": {
+      "name": "Switzerland",
+      "rank": 17,
+      "prev_rank": 19,
+      "points": 1676.0,
+      "movement": 2
+    },
+    "uruguay": {
+      "name": "Uruguay",
+      "rank": 18,
+      "prev_rank": 16,
+      "points": 1649.96,
+      "movement": -2
+    },
+    "senegal": {
+      "name": "Senegal",
+      "rank": 19,
+      "prev_rank": 15,
+      "points": 1638.36,
+      "movement": -4
+    },
+    "denmark": {
+      "name": "Denmark",
+      "rank": 20,
+      "prev_rank": 21,
+      "points": 1619.47,
+      "movement": 1
+    },
+    "ir iran": {
+      "name": "IR Iran",
+      "rank": 21,
+      "prev_rank": 20,
+      "points": 1611.18,
+      "movement": -1
+    },
+    "norway": {
+      "name": "Norway",
+      "rank": 22,
+      "prev_rank": 31,
+      "points": 1606.48,
+      "movement": 9
+    },
+    "austria": {
+      "name": "Austria",
+      "rank": 23,
+      "prev_rank": 24,
+      "points": 1599.99,
+      "movement": 1
+    },
+    "nigeria": {
+      "name": "Nigeria",
+      "rank": 24,
+      "prev_rank": 26,
+      "points": 1585.02,
+      "movement": 2
+    },
+    "australia": {
+      "name": "Australia",
+      "rank": 25,
+      "prev_rank": 27,
+      "points": 1584.55,
+      "movement": 2
+    },
+    "egypt": {
+      "name": "Egypt",
+      "rank": 26,
+      "prev_rank": 29,
+      "points": 1583.37,
+      "movement": 3
+    },
+    "algeria": {
+      "name": "Algeria",
+      "rank": 27,
+      "prev_rank": 28,
+      "points": 1575.64,
+      "movement": 1
+    },
+    "korea republic": {
+      "name": "Korea Republic",
+      "rank": 28,
+      "prev_rank": 25,
+      "points": 1558.72,
+      "movement": -3
+    },
+    "ecuador": {
+      "name": "Ecuador",
+      "rank": 29,
+      "prev_rank": 23,
+      "points": 1558.35,
+      "movement": -6
+    },
+    "cote d'ivoire": {
+      "name": "Côte d'Ivoire",
+      "rank": 30,
+      "prev_rank": 33,
+      "points": 1551.71,
+      "movement": 3
+    },
+    "canada": {
+      "name": "Canada",
+      "rank": 31,
+      "prev_rank": 30,
+      "points": 1551.07,
+      "movement": -1
+    },
+    "turkiye": {
+      "name": "Türkiye",
+      "rank": 32,
+      "prev_rank": 22,
+      "points": 1550.13,
+      "movement": -10
+    },
+    "ukraine": {
+      "name": "Ukraine",
+      "rank": 33,
+      "prev_rank": 32,
+      "points": 1549.29,
+      "movement": -1
+    },
+    "russia": {
+      "name": "Russia",
+      "rank": 34,
+      "prev_rank": 35,
+      "points": 1529.6,
+      "movement": 1
+    },
+    "poland": {
+      "name": "Poland",
+      "rank": 35,
+      "prev_rank": 36,
+      "points": 1526.18,
+      "movement": 1
+    },
+    "sweden": {
+      "name": "Sweden",
+      "rank": 36,
+      "prev_rank": 38,
+      "points": 1517.99,
+      "movement": 2
+    },
+    "paraguay": {
+      "name": "Paraguay",
+      "rank": 37,
+      "prev_rank": 41,
+      "points": 1517.39,
+      "movement": 4
+    },
+    "wales": {
+      "name": "Wales",
+      "rank": 38,
+      "prev_rank": 37,
+      "points": 1516.95,
+      "movement": -1
+    },
+    "hungary": {
+      "name": "Hungary",
+      "rank": 39,
+      "prev_rank": 39,
+      "points": 1506.39,
+      "movement": 0
+    },
+    "serbia": {
+      "name": "Serbia",
+      "rank": 40,
+      "prev_rank": 43,
+      "points": 1502.13,
+      "movement": 3
+    },
+    "scotland": {
+      "name": "Scotland",
+      "rank": 41,
+      "prev_rank": 42,
+      "points": 1491.22,
+      "movement": 1
+    },
+    "panama": {
+      "name": "Panama",
+      "rank": 42,
+      "prev_rank": 34,
+      "points": 1489.05,
+      "movement": -8
+    },
+    "cameroon": {
+      "name": "Cameroon",
+      "rank": 43,
+      "prev_rank": 44,
+      "points": 1481.24,
+      "movement": 1
+    },
+    "slovakia": {
+      "name": "Slovakia",
+      "rank": 44,
+      "prev_rank": 47,
+      "points": 1473.66,
+      "movement": 3
+    },
+    "greece": {
+      "name": "Greece",
+      "rank": 45,
+      "prev_rank": 48,
+      "points": 1473.19,
+      "movement": 3
+    },
+    "congo dr": {
+      "name": "Congo DR",
+      "rank": 46,
+      "prev_rank": 46,
+      "points": 1472.37,
+      "movement": 0
+    },
+    "venezuela": {
+      "name": "Venezuela",
+      "rank": 47,
+      "prev_rank": 49,
+      "points": 1469.18,
+      "movement": 2
+    },
+    "czechia": {
+      "name": "Czechia",
+      "rank": 48,
+      "prev_rank": 40,
+      "points": 1467.26,
+      "movement": -8
+    },
+    "chile": {
+      "name": "Chile",
+      "rank": 49,
+      "prev_rank": 51,
+      "points": 1458.2,
+      "movement": 2
+    },
+    "peru": {
+      "name": "Peru",
+      "rank": 50,
+      "prev_rank": 52,
+      "points": 1457.69,
+      "movement": 2
+    },
+    "costa rica": {
+      "name": "Costa Rica",
+      "rank": 51,
+      "prev_rank": 53,
+      "points": 1456.03,
+      "movement": 2
+    },
+    "romania": {
+      "name": "Romania",
+      "rank": 52,
+      "prev_rank": 54,
+      "points": 1455.89,
+      "movement": 2
+    },
+    "mali": {
+      "name": "Mali",
+      "rank": 53,
+      "prev_rank": 55,
+      "points": 1455.59,
+      "movement": 2
+    },
+    "south africa": {
+      "name": "South Africa",
+      "rank": 54,
+      "prev_rank": 60,
+      "points": 1451.24,
+      "movement": 6
+    },
+    "republic of ireland": {
+      "name": "Republic of Ireland",
+      "rank": 55,
+      "prev_rank": 58,
+      "points": 1441.1,
+      "movement": 3
+    },
+    "slovenia": {
+      "name": "Slovenia",
+      "rank": 56,
+      "prev_rank": 59,
+      "points": 1441.09,
+      "movement": 3
+    },
+    "tunisia": {
+      "name": "Tunisia",
+      "rank": 57,
+      "prev_rank": 45,
+      "points": 1437.69,
+      "movement": -12
+    },
+    "uzbekistan": {
+      "name": "Uzbekistan",
+      "rank": 58,
+      "prev_rank": 50,
+      "points": 1432.84,
+      "movement": -8
+    },
+    "saudi arabia": {
+      "name": "Saudi Arabia",
+      "rank": 59,
+      "prev_rank": 61,
+      "points": 1426.71,
+      "movement": 2
+    },
+    "iraq": {
+      "name": "Iraq",
+      "rank": 60,
+      "prev_rank": 57,
+      "points": 1419.24,
+      "movement": -3
+    },
+    "qatar": {
+      "name": "Qatar",
+      "rank": 61,
+      "prev_rank": 56,
+      "points": 1411.06,
+      "movement": -5
+    },
+    "bosnia and herzegovina": {
+      "name": "Bosnia and Herzegovina",
+      "rank": 62,
+      "prev_rank": 64,
+      "points": 1408.93,
+      "movement": 2
+    },
+    "burkina faso": {
+      "name": "Burkina Faso",
+      "rank": 63,
+      "prev_rank": 62,
+      "points": 1406.99,
+      "movement": -1
+    },
+    "cabo verde": {
+      "name": "Cabo Verde",
+      "rank": 64,
+      "prev_rank": 67,
+      "points": 1401.77,
+      "movement": 3
+    },
+    "ghana": {
+      "name": "Ghana",
+      "rank": 65,
+      "prev_rank": 73,
+      "points": 1398.57,
+      "movement": 8
+    },
+    "honduras": {
+      "name": "Honduras",
+      "rank": 66,
+      "prev_rank": 65,
+      "points": 1378.97,
+      "movement": -1
+    },
+    "albania": {
+      "name": "Albania",
+      "rank": 67,
+      "prev_rank": 66,
+      "points": 1376.03,
+      "movement": -1
+    },
+    "united arab emirates": {
+      "name": "United Arab Emirates",
+      "rank": 68,
+      "prev_rank": 68,
+      "points": 1370.47,
+      "movement": 0
+    },
+    "north macedonia": {
+      "name": "North Macedonia",
+      "rank": 69,
+      "prev_rank": 69,
+      "points": 1369.16,
+      "movement": 0
+    },
+    "northern ireland": {
+      "name": "Northern Ireland",
+      "rank": 70,
+      "prev_rank": 70,
+      "points": 1365.3,
+      "movement": 0
+    },
+    "jamaica": {
+      "name": "Jamaica",
+      "rank": 71,
+      "prev_rank": 71,
+      "points": 1357.84,
+      "movement": 0
+    },
+    "jordan": {
+      "name": "Jordan",
+      "rank": 72,
+      "prev_rank": 63,
+      "points": 1355.89,
+      "movement": -9
+    },
+    "georgia": {
+      "name": "Georgia",
+      "rank": 73,
+      "prev_rank": 72,
+      "points": 1355.26,
+      "movement": -1
+    },
+    "iceland": {
+      "name": "Iceland",
+      "rank": 74,
+      "prev_rank": 74,
+      "points": 1342.77,
+      "movement": 0
+    },
+    "finland": {
+      "name": "Finland",
+      "rank": 75,
+      "prev_rank": 75,
+      "points": 1341.92,
+      "movement": 0
+    },
+    "israel": {
+      "name": "Israel",
+      "rank": 76,
+      "prev_rank": 76,
+      "points": 1333.9,
+      "movement": 0
+    },
+    "bolivia": {
+      "name": "Bolivia",
+      "rank": 77,
+      "prev_rank": 77,
+      "points": 1326.0,
+      "movement": 0
+    },
+    "kosovo": {
+      "name": "Kosovo",
+      "rank": 78,
+      "prev_rank": 78,
+      "points": 1319.12,
+      "movement": 0
+    },
+    "oman": {
+      "name": "Oman",
+      "rank": 79,
+      "prev_rank": 79,
+      "points": 1306.9,
+      "movement": 0
+    },
+    "montenegro": {
+      "name": "Montenegro",
+      "rank": 80,
+      "prev_rank": 80,
+      "points": 1301.98,
+      "movement": 0
+    },
+    "curacao": {
+      "name": "Curaçao",
+      "rank": 81,
+      "prev_rank": 82,
+      "points": 1299.41,
+      "movement": 1
+    },
+    "guinea": {
+      "name": "Guinea",
+      "rank": 82,
+      "prev_rank": 81,
+      "points": 1295.6,
+      "movement": -1
+    },
+    "syria": {
+      "name": "Syria",
+      "rank": 83,
+      "prev_rank": 84,
+      "points": 1283.05,
+      "movement": 1
+    },
+    "new zealand": {
+      "name": "New Zealand",
+      "rank": 84,
+      "prev_rank": 85,
+      "points": 1277.34,
+      "movement": 1
+    },
+    "gabon": {
+      "name": "Gabon",
+      "rank": 85,
+      "prev_rank": 86,
+      "points": 1272.51,
+      "movement": 1
+    },
+    "bulgaria": {
+      "name": "Bulgaria",
+      "rank": 86,
+      "prev_rank": 87,
+      "points": 1271.68,
+      "movement": 1
+    },
+    "angola": {
+      "name": "Angola",
+      "rank": 87,
+      "prev_rank": 88,
+      "points": 1265.58,
+      "movement": 1
+    },
+    "haiti": {
+      "name": "Haiti",
+      "rank": 88,
+      "prev_rank": 83,
+      "points": 1264.58,
+      "movement": -5
+    },
+    "uganda": {
+      "name": "Uganda",
+      "rank": 89,
+      "prev_rank": 89,
+      "points": 1264.09,
+      "movement": 0
+    },
+    "zambia": {
+      "name": "Zambia",
+      "rank": 90,
+      "prev_rank": 90,
+      "points": 1255.82,
+      "movement": 0
+    },
+    "china pr": {
+      "name": "China PR",
+      "rank": 91,
+      "prev_rank": 91,
+      "points": 1254.81,
+      "movement": 0
+    },
+    "bahrain": {
+      "name": "Bahrain",
+      "rank": 92,
+      "prev_rank": 92,
+      "points": 1254.41,
+      "movement": 0
+    },
+    "benin": {
+      "name": "Benin",
+      "rank": 93,
+      "prev_rank": 93,
+      "points": 1252.17,
+      "movement": 0
+    },
+    "thailand": {
+      "name": "Thailand",
+      "rank": 94,
+      "prev_rank": 94,
+      "points": 1250.8,
+      "movement": 0
+    },
+    "palestine": {
+      "name": "Palestine",
+      "rank": 95,
+      "prev_rank": 95,
+      "points": 1243.71,
+      "movement": 0
+    },
+    "belarus": {
+      "name": "Belarus",
+      "rank": 96,
+      "prev_rank": 96,
+      "points": 1242.88,
+      "movement": 0
+    },
+    "guatemala": {
+      "name": "Guatemala",
+      "rank": 97,
+      "prev_rank": 97,
+      "points": 1238.74,
+      "movement": 0
+    },
+    "luxembourg": {
+      "name": "Luxembourg",
+      "rank": 98,
+      "prev_rank": 98,
+      "points": 1232.82,
+      "movement": 0
+    },
+    "vietnam": {
+      "name": "Vietnam",
+      "rank": 99,
+      "prev_rank": 99,
+      "points": 1225.68,
+      "movement": 0
+    },
+    "el salvador": {
+      "name": "El Salvador",
+      "rank": 100,
+      "prev_rank": 100,
+      "points": 1225.34,
+      "movement": 0
+    },
+    "tajikistan": {
+      "name": "Tajikistan",
+      "rank": 101,
+      "prev_rank": 101,
+      "points": 1224.19,
+      "movement": 0
+    },
+    "trinidad and tobago": {
+      "name": "Trinidad and Tobago",
+      "rank": 102,
+      "prev_rank": 102,
+      "points": 1219.59,
+      "movement": 0
+    },
+    "mozambique": {
+      "name": "Mozambique",
+      "rank": 103,
+      "prev_rank": 103,
+      "points": 1218.62,
+      "movement": 0
+    },
+    "madagascar": {
+      "name": "Madagascar",
+      "rank": 104,
+      "prev_rank": 104,
+      "points": 1202.69,
+      "movement": 0
+    },
+    "equatorial guinea": {
+      "name": "Equatorial Guinea",
+      "rank": 105,
+      "prev_rank": 105,
+      "points": 1195.2,
+      "movement": 0
+    },
+    "kyrgyz republic": {
+      "name": "Kyrgyz Republic",
+      "rank": 106,
+      "prev_rank": 106,
+      "points": 1192.16,
+      "movement": 0
+    },
+    "armenia": {
+      "name": "Armenia",
+      "rank": 107,
+      "prev_rank": 107,
+      "points": 1189.63,
+      "movement": 0
+    },
+    "comoros": {
+      "name": "Comoros",
+      "rank": 108,
+      "prev_rank": 108,
+      "points": 1187.91,
+      "movement": 0
+    },
+    "kenya": {
+      "name": "Kenya",
+      "rank": 109,
+      "prev_rank": 109,
+      "points": 1185.08,
+      "movement": 0
+    },
+    "libya": {
+      "name": "Libya",
+      "rank": 110,
+      "prev_rank": 110,
+      "points": 1182.08,
+      "movement": 0
+    },
+    "kazakhstan": {
+      "name": "Kazakhstan",
+      "rank": 111,
+      "prev_rank": 111,
+      "points": 1180.78,
+      "movement": 0
+    },
+    "tanzania": {
+      "name": "Tanzania",
+      "rank": 112,
+      "prev_rank": 112,
+      "points": 1180.27,
+      "movement": 0
+    },
+    "mauritania": {
+      "name": "Mauritania",
+      "rank": 113,
+      "prev_rank": 113,
+      "points": 1176.68,
+      "movement": 0
+    },
+    "niger": {
+      "name": "Niger",
+      "rank": 114,
+      "prev_rank": 114,
+      "points": 1175.33,
+      "movement": 0
+    },
+    "lebanon": {
+      "name": "Lebanon",
+      "rank": 115,
+      "prev_rank": 115,
+      "points": 1172.22,
+      "movement": 0
+    },
+    "the gambia": {
+      "name": "The Gambia",
+      "rank": 116,
+      "prev_rank": 116,
+      "points": 1159.64,
+      "movement": 0
+    },
+    "sudan": {
+      "name": "Sudan",
+      "rank": 117,
+      "prev_rank": 117,
+      "points": 1157.22,
+      "movement": 0
+    },
+    "indonesia": {
+      "name": "Indonesia",
+      "rank": 118,
+      "prev_rank": 118,
+      "points": 1157.14,
+      "movement": 0
+    },
+    "togo": {
+      "name": "Togo",
+      "rank": 119,
+      "prev_rank": 119,
+      "points": 1152.76,
+      "movement": 0
+    },
+    "dpr korea": {
+      "name": "DPR Korea",
+      "rank": 120,
+      "prev_rank": 120,
+      "points": 1151.05,
+      "movement": 0
+    },
+    "namibia": {
+      "name": "Namibia",
+      "rank": 121,
+      "prev_rank": 121,
+      "points": 1148.84,
+      "movement": 0
+    },
+    "sierra leone": {
+      "name": "Sierra Leone",
+      "rank": 122,
+      "prev_rank": 122,
+      "points": 1147.56,
+      "movement": 0
+    },
+    "faroe islands": {
+      "name": "Faroe Islands",
+      "rank": 123,
+      "prev_rank": 123,
+      "points": 1136.59,
+      "movement": 0
+    },
+    "cyprus": {
+      "name": "Cyprus",
+      "rank": 124,
+      "prev_rank": 124,
+      "points": 1133.25,
+      "movement": 0
+    },
+    "suriname": {
+      "name": "Suriname",
+      "rank": 125,
+      "prev_rank": 125,
+      "points": 1132.43,
+      "movement": 0
+    },
+    "azerbaijan": {
+      "name": "Azerbaijan",
+      "rank": 126,
+      "prev_rank": 126,
+      "points": 1132.0,
+      "movement": 0
+    },
+    "estonia": {
+      "name": "Estonia",
+      "rank": 127,
+      "prev_rank": 127,
+      "points": 1130.64,
+      "movement": 0
+    },
+    "rwanda": {
+      "name": "Rwanda",
+      "rank": 128,
+      "prev_rank": 128,
+      "points": 1126.62,
+      "movement": 0
+    },
+    "malawi": {
+      "name": "Malawi",
+      "rank": 129,
+      "prev_rank": 129,
+      "points": 1122.05,
+      "movement": 0
+    },
+    "zimbabwe": {
+      "name": "Zimbabwe",
+      "rank": 130,
+      "prev_rank": 130,
+      "points": 1119.78,
+      "movement": 0
+    },
+    "nicaragua": {
+      "name": "Nicaragua",
+      "rank": 131,
+      "prev_rank": 131,
+      "points": 1114.63,
+      "movement": 0
+    },
+    "guinea-bissau": {
+      "name": "Guinea-Bissau",
+      "rank": 132,
+      "prev_rank": 132,
+      "points": 1108.38,
+      "movement": 0
+    },
+    "kuwait": {
+      "name": "Kuwait",
+      "rank": 133,
+      "prev_rank": 133,
+      "points": 1106.47,
+      "movement": 0
+    },
+    "congo": {
+      "name": "Congo",
+      "rank": 134,
+      "prev_rank": 134,
+      "points": 1105.96,
+      "movement": 0
+    },
+    "philippines": {
+      "name": "Philippines",
+      "rank": 135,
+      "prev_rank": 135,
+      "points": 1100.95,
+      "movement": 0
+    },
+    "malaysia": {
+      "name": "Malaysia",
+      "rank": 136,
+      "prev_rank": 136,
+      "points": 1086.22,
+      "movement": 0
+    },
+    "latvia": {
+      "name": "Latvia",
+      "rank": 137,
+      "prev_rank": 137,
+      "points": 1085.66,
+      "movement": 0
+    },
+    "india": {
+      "name": "India",
+      "rank": 138,
+      "prev_rank": 138,
+      "points": 1084.93,
+      "movement": 0
+    },
+    "central african republic": {
+      "name": "Central African Republic",
+      "rank": 139,
+      "prev_rank": 139,
+      "points": 1080.82,
+      "movement": 0
+    },
+    "liberia": {
+      "name": "Liberia",
+      "rank": 140,
+      "prev_rank": 140,
+      "points": 1080.44,
+      "movement": 0
+    },
+    "turkmenistan": {
+      "name": "Turkmenistan",
+      "rank": 141,
+      "prev_rank": 141,
+      "points": 1078.65,
+      "movement": 0
+    },
+    "burundi": {
+      "name": "Burundi",
+      "rank": 142,
+      "prev_rank": 142,
+      "points": 1078.01,
+      "movement": 0
+    },
+    "ethiopia": {
+      "name": "Ethiopia",
+      "rank": 143,
+      "prev_rank": 143,
+      "points": 1077.52,
+      "movement": 0
+    },
+    "dominican republic": {
+      "name": "Dominican Republic",
+      "rank": 144,
+      "prev_rank": 144,
+      "points": 1076.5,
+      "movement": 0
+    },
+    "yemen": {
+      "name": "Yemen",
+      "rank": 145,
+      "prev_rank": 145,
+      "points": 1065.24,
+      "movement": 0
+    },
+    "lesotho": {
+      "name": "Lesotho",
+      "rank": 146,
+      "prev_rank": 146,
+      "points": 1064.29,
+      "movement": 0
+    },
+    "botswana": {
+      "name": "Botswana",
+      "rank": 147,
+      "prev_rank": 147,
+      "points": 1063.63,
+      "movement": 0
+    },
+    "singapore": {
+      "name": "Singapore",
+      "rank": 148,
+      "prev_rank": 148,
+      "points": 1057.95,
+      "movement": 0
+    },
+    "lithuania": {
+      "name": "Lithuania",
+      "rank": 149,
+      "prev_rank": 149,
+      "points": 1056.85,
+      "movement": 0
+    },
+    "guyana": {
+      "name": "Guyana",
+      "rank": 150,
+      "prev_rank": 150,
+      "points": 1049.32,
+      "movement": 0
+    },
+    "new caledonia": {
+      "name": "New Caledonia",
+      "rank": 151,
+      "prev_rank": 151,
+      "points": 1036.95,
+      "movement": 0
+    },
+    "st. kitts and nevis": {
+      "name": "St. Kitts and Nevis",
+      "rank": 152,
+      "prev_rank": 152,
+      "points": 1036.33,
+      "movement": 0
+    },
+    "solomon islands": {
+      "name": "Solomon Islands",
+      "rank": 153,
+      "prev_rank": 153,
+      "points": 1031.89,
+      "movement": 0
+    },
+    "puerto rico": {
+      "name": "Puerto Rico",
+      "rank": 154,
+      "prev_rank": 154,
+      "points": 1024.3,
+      "movement": 0
+    },
+    "fiji": {
+      "name": "Fiji",
+      "rank": 155,
+      "prev_rank": 155,
+      "points": 1024.17,
+      "movement": 0
+    },
+    "hong kong": {
+      "name": "Hong Kong",
+      "rank": 156,
+      "prev_rank": 156,
+      "points": 1024.16,
+      "movement": 0
+    },
+    "tahiti": {
+      "name": "Tahiti",
+      "rank": 157,
+      "prev_rank": 157,
+      "points": 1019.04,
+      "movement": 0
+    },
+    "myanmar": {
+      "name": "Myanmar",
+      "rank": 158,
+      "prev_rank": 158,
+      "points": 1010.91,
+      "movement": 0
+    },
+    "moldova": {
+      "name": "Moldova",
+      "rank": 159,
+      "prev_rank": 159,
+      "points": 1008.24,
+      "movement": 0
+    },
+    "vanuatu": {
+      "name": "Vanuatu",
+      "rank": 160,
+      "prev_rank": 160,
+      "points": 1002.53,
+      "movement": 0
+    },
+    "malta": {
+      "name": "Malta",
+      "rank": 161,
+      "prev_rank": 161,
+      "points": 992.79,
+      "movement": 0
+    },
+    "antigua and barbuda": {
+      "name": "Antigua and Barbuda",
+      "rank": 162,
+      "prev_rank": 162,
+      "points": 986.58,
+      "movement": 0
+    },
+    "grenada": {
+      "name": "Grenada",
+      "rank": 163,
+      "prev_rank": 163,
+      "points": 981.82,
+      "movement": 0
+    },
+    "cuba": {
+      "name": "Cuba",
+      "rank": 164,
+      "prev_rank": 164,
+      "points": 981.42,
+      "movement": 0
+    },
+    "eswatini": {
+      "name": "Eswatini",
+      "rank": 165,
+      "prev_rank": 165,
+      "points": 979.01,
+      "movement": 0
+    },
+    "st. lucia": {
+      "name": "St. Lucia",
+      "rank": 166,
+      "prev_rank": 166,
+      "points": 976.71,
+      "movement": 0
+    },
+    "bermuda": {
+      "name": "Bermuda",
+      "rank": 167,
+      "prev_rank": 167,
+      "points": 975.05,
+      "movement": 0
+    },
+    "papua new guinea": {
+      "name": "Papua New Guinea",
+      "rank": 168,
+      "prev_rank": 168,
+      "points": 974.9,
+      "movement": 0
+    },
+    "south sudan": {
+      "name": "South Sudan",
+      "rank": 169,
+      "prev_rank": 169,
+      "points": 970.94,
+      "movement": 0
+    },
+    "st. vincent / grenadines": {
+      "name": "St. Vincent / Grenadines",
+      "rank": 170,
+      "prev_rank": 170,
+      "points": 968.27,
+      "movement": 0
+    },
+    "afghanistan": {
+      "name": "Afghanistan",
+      "rank": 171,
+      "prev_rank": 171,
+      "points": 968.07,
+      "movement": 0
+    },
+    "andorra": {
+      "name": "Andorra",
+      "rank": 172,
+      "prev_rank": 172,
+      "points": 946.43,
+      "movement": 0
+    },
+    "maldives": {
+      "name": "Maldives",
+      "rank": 173,
+      "prev_rank": 173,
+      "points": 943.92,
+      "movement": 0
+    },
+    "chinese taipei": {
+      "name": "Chinese Taipei",
+      "rank": 174,
+      "prev_rank": 174,
+      "points": 923.78,
+      "movement": 0
+    },
+    "cambodia": {
+      "name": "Cambodia",
+      "rank": 175,
+      "prev_rank": 175,
+      "points": 922.32,
+      "movement": 0
+    },
+    "montserrat": {
+      "name": "Montserrat",
+      "rank": 176,
+      "prev_rank": 176,
+      "points": 916.75,
+      "movement": 0
+    },
+    "nepal": {
+      "name": "Nepal",
+      "rank": 177,
+      "prev_rank": 177,
+      "points": 914.54,
+      "movement": 0
+    },
+    "mauritius": {
+      "name": "Mauritius",
+      "rank": 178,
+      "prev_rank": 178,
+      "points": 911.49,
+      "movement": 0
+    },
+    "barbados": {
+      "name": "Barbados",
+      "rank": 179,
+      "prev_rank": 179,
+      "points": 909.89,
+      "movement": 0
+    },
+    "belize": {
+      "name": "Belize",
+      "rank": 180,
+      "prev_rank": 180,
+      "points": 907.0,
+      "movement": 0
+    },
+    "bangladesh": {
+      "name": "Bangladesh",
+      "rank": 181,
+      "prev_rank": 181,
+      "points": 902.93,
+      "movement": 0
+    },
+    "dominica": {
+      "name": "Dominica",
+      "rank": 182,
+      "prev_rank": 182,
+      "points": 897.69,
+      "movement": 0
+    },
+    "chad": {
+      "name": "Chad",
+      "rank": 183,
+      "prev_rank": 183,
+      "points": 896.85,
+      "movement": 0
+    },
+    "eritrea": {
+      "name": "Eritrea",
+      "rank": 184,
+      "prev_rank": 184,
+      "points": 887.06,
+      "movement": 0
+    },
+    "laos": {
+      "name": "Laos",
+      "rank": 185,
+      "prev_rank": 185,
+      "points": 885.03,
+      "movement": 0
+    },
+    "cook islands": {
+      "name": "Cook Islands",
+      "rank": 186,
+      "prev_rank": 186,
+      "points": 877.53,
+      "movement": 0
+    },
+    "sri lanka": {
+      "name": "Sri Lanka",
+      "rank": 187,
+      "prev_rank": 187,
+      "points": 876.86,
+      "movement": 0
+    },
+    "samoa": {
+      "name": "Samoa",
+      "rank": 188,
+      "prev_rank": 188,
+      "points": 876.41,
+      "movement": 0
+    },
+    "aruba": {
+      "name": "Aruba",
+      "rank": 189,
+      "prev_rank": 189,
+      "points": 875.61,
+      "movement": 0
+    },
+    "mongolia": {
+      "name": "Mongolia",
+      "rank": 190,
+      "prev_rank": 190,
+      "points": 874.47,
+      "movement": 0
+    },
+    "american samoa": {
+      "name": "American Samoa",
+      "rank": 191,
+      "prev_rank": 191,
+      "points": 871.61,
+      "movement": 0
+    },
+    "bhutan": {
+      "name": "Bhutan",
+      "rank": 192,
+      "prev_rank": 192,
+      "points": 870.81,
+      "movement": 0
+    },
+    "macau": {
+      "name": "Macau",
+      "rank": 193,
+      "prev_rank": 193,
+      "points": 858.03,
+      "movement": 0
+    },
+    "brunei": {
+      "name": "Brunei",
+      "rank": 194,
+      "prev_rank": 194,
+      "points": 857.73,
+      "movement": 0
+    },
+    "sao tome and principe": {
+      "name": "São Tomé and Príncipe",
+      "rank": 195,
+      "prev_rank": 195,
+      "points": 855.44,
+      "movement": 0
+    },
+    "djibouti": {
+      "name": "Djibouti",
+      "rank": 196,
+      "prev_rank": 196,
+      "points": 853.58,
+      "movement": 0
+    },
+    "cayman islands": {
+      "name": "Cayman Islands",
+      "rank": 197,
+      "prev_rank": 197,
+      "points": 850.06,
+      "movement": 0
+    },
+    "pakistan": {
+      "name": "Pakistan",
+      "rank": 198,
+      "prev_rank": 198,
+      "points": 840.28,
+      "movement": 0
+    },
+    "somalia": {
+      "name": "Somalia",
+      "rank": 199,
+      "prev_rank": 199,
+      "points": 839.17,
+      "movement": 0
+    },
+    "tonga": {
+      "name": "Tonga",
+      "rank": 200,
+      "prev_rank": 200,
+      "points": 835.64,
+      "movement": 0
+    },
+    "timor-leste": {
+      "name": "Timor-Leste",
+      "rank": 201,
+      "prev_rank": 201,
+      "points": 831.0,
+      "movement": 0
+    },
+    "gibraltar": {
+      "name": "Gibraltar",
+      "rank": 202,
+      "prev_rank": 202,
+      "points": 820.26,
+      "movement": 0
+    },
+    "guam": {
+      "name": "Guam",
+      "rank": 203,
+      "prev_rank": 203,
+      "points": 819.54,
+      "movement": 0
+    },
+    "seychelles": {
+      "name": "Seychelles",
+      "rank": 204,
+      "prev_rank": 204,
+      "points": 804.16,
+      "movement": 0
+    },
+    "turks and caicos islands": {
+      "name": "Turks and Caicos Islands",
+      "rank": 205,
+      "prev_rank": 205,
+      "points": 803.98,
+      "movement": 0
+    },
+    "liechtenstein": {
+      "name": "Liechtenstein",
+      "rank": 206,
+      "prev_rank": 206,
+      "points": 797.7,
+      "movement": 0
+    },
+    "bahamas": {
+      "name": "Bahamas",
+      "rank": 207,
+      "prev_rank": 207,
+      "points": 786.82,
+      "movement": 0
+    },
+    "us virgin islands": {
+      "name": "US Virgin Islands",
+      "rank": 208,
+      "prev_rank": 208,
+      "points": 779.76,
+      "movement": 0
+    },
+    "british virgin islands": {
+      "name": "British Virgin Islands",
+      "rank": 209,
+      "prev_rank": 209,
+      "points": 777.41,
+      "movement": 0
+    },
+    "anguilla": {
+      "name": "Anguilla",
+      "rank": 210,
+      "prev_rank": 210,
+      "points": 760.25,
+      "movement": 0
+    },
+    "san marino": {
+      "name": "San Marino",
+      "rank": 211,
+      "prev_rank": 211,
+      "points": 721.2,
+      "movement": 0
+    }
+  }
+}

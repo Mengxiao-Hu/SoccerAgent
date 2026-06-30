@@ -1,0 +1,432 @@
+{
+  "cape verde_vs_uruguay": {
+    "match_id": "4667800",
+    "home_team": "Uruguay",
+    "away_team": "Cape Verde",
+    "date": "2026-06-21",
+    "stage": "World Cup Grp. H",
+    "score": {
+      "home": 2,
+      "away": 2
+    },
+    "status": "finished",
+    "home_formation": "4-2-3-1",
+    "away_formation": "4-1-4-1",
+    "home_lineup": [
+      {
+        "name": "Fernando Muslera",
+        "shirt": "23",
+        "position": "GK"
+      },
+      {
+        "name": "Guillermo Varela",
+        "shirt": "13",
+        "position": "RB"
+      },
+      {
+        "name": "Sebastián Cáceres",
+        "shirt": "3",
+        "position": "CB"
+      },
+      {
+        "name": "Mathías Olivera",
+        "shirt": "16",
+        "position": "LB"
+      },
+      {
+        "name": "Juan Sanabria",
+        "shirt": "25",
+        "position": "LB"
+      },
+      {
+        "name": "Rodrigo Bentancur",
+        "shirt": "6",
+        "position": "DM"
+      },
+      {
+        "name": "Manuel Ugarte",
+        "shirt": "5",
+        "position": "CM"
+      },
+      {
+        "name": "Agustín Canobbio",
+        "shirt": "14",
+        "position": "AM"
+      },
+      {
+        "name": "Federico Valverde",
+        "shirt": "8",
+        "position": "AM"
+      },
+      {
+        "name": "Maxi Araújo",
+        "shirt": "20",
+        "position": "LM"
+      },
+      {
+        "name": "Federico Viñas",
+        "shirt": "21",
+        "position": "ST"
+      }
+    ],
+    "home_bench": [
+      {
+        "name": "Nicolás de la Cruz",
+        "shirt": "7",
+        "position": ""
+      },
+      {
+        "name": "Darwin Núñez",
+        "shirt": "9",
+        "position": ""
+      },
+      {
+        "name": "Brian Rodríguez",
+        "shirt": "18",
+        "position": ""
+      },
+      {
+        "name": "Santiago Mele",
+        "shirt": "12",
+        "position": ""
+      },
+      {
+        "name": "Sergio Rochet",
+        "shirt": "1",
+        "position": ""
+      },
+      {
+        "name": "Joaquín Piquerez",
+        "shirt": "22",
+        "position": ""
+      },
+      {
+        "name": "José Giménez",
+        "shirt": "2",
+        "position": ""
+      },
+      {
+        "name": "Matías Viña",
+        "shirt": "17",
+        "position": ""
+      },
+      {
+        "name": "Santiago Bueno",
+        "shirt": "24",
+        "position": ""
+      },
+      {
+        "name": "Emiliano Martínez",
+        "shirt": "15",
+        "position": ""
+      },
+      {
+        "name": "Facundo Pellistri",
+        "shirt": "11",
+        "position": ""
+      },
+      {
+        "name": "Rodrigo Aguirre",
+        "shirt": "19",
+        "position": ""
+      },
+      {
+        "name": "Rodrigo Zalazar",
+        "shirt": "26",
+        "position": ""
+      }
+    ],
+    "away_lineup": [
+      {
+        "name": "Vozinha",
+        "shirt": "1",
+        "position": "GK"
+      },
+      {
+        "name": "Steven Moreira",
+        "shirt": "22",
+        "position": "RB"
+      },
+      {
+        "name": "Roberto Lopes",
+        "shirt": "4",
+        "position": "CB"
+      },
+      {
+        "name": "Diney Borges",
+        "shirt": "3",
+        "position": "LB"
+      },
+      {
+        "name": "Sidny Lopes Cabral",
+        "shirt": "13",
+        "position": "LB"
+      },
+      {
+        "name": "Kevin Pina",
+        "shirt": "6",
+        "position": "DM"
+      },
+      {
+        "name": "Ryan Mendes",
+        "shirt": "20",
+        "position": "RM"
+      },
+      {
+        "name": "Telmo Arcanjo",
+        "shirt": "18",
+        "position": "CAM"
+      },
+      {
+        "name": "Jamiro Monteiro",
+        "shirt": "10",
+        "position": "AM"
+      },
+      {
+        "name": "Garry Rodrigues",
+        "shirt": "11",
+        "position": "LM"
+      },
+      {
+        "name": "Gilson Benchimol",
+        "shirt": "9",
+        "position": "ST"
+      }
+    ],
+    "away_bench": [
+      {
+        "name": "Deroy Duarte",
+        "shirt": "14",
+        "position": ""
+      },
+      {
+        "name": "Hélio Varela",
+        "shirt": "26",
+        "position": ""
+      },
+      {
+        "name": "Nuno da Costa",
+        "shirt": "21",
+        "position": ""
+      },
+      {
+        "name": "Laros Duarte",
+        "shirt": "15",
+        "position": ""
+      },
+      {
+        "name": "Yannick Semedo",
+        "shirt": "16",
+        "position": ""
+      },
+      {
+        "name": "Carlos Dos Santos",
+        "shirt": "23",
+        "position": ""
+      },
+      {
+        "name": "Márcio Rosa",
+        "shirt": "12",
+        "position": ""
+      },
+      {
+        "name": "Kelvin Pires",
+        "shirt": "25",
+        "position": ""
+      },
+      {
+        "name": "Logan Costa",
+        "shirt": "5",
+        "position": ""
+      },
+      {
+        "name": "Stopira",
+        "shirt": "2",
+        "position": ""
+      },
+      {
+        "name": "Wagner Pina",
+        "shirt": "24",
+        "position": ""
+      },
+      {
+        "name": "João Paulo",
+        "shirt": "8",
+        "position": ""
+      },
+      {
+        "name": "Dailon Livramento",
+        "shirt": "19",
+        "position": ""
+      },
+      {
+        "name": "Jovane Cabral",
+        "shirt": "7",
+        "position": ""
+      },
+      {
+        "name": "Willy Semedo",
+        "shirt": "17",
+        "position": ""
+      }
+    ],
+    "home_coach": "Marcelo Bielsa",
+    "away_coach": "Bubista",
+    "events": [
+      {
+        "minute": "5",
+        "type": "Card",
+        "player": "Sidny Lopes Cabral",
+        "team": "away",
+        "card": "Yellow"
+      },
+      {
+        "minute": "20",
+        "type": "Card",
+        "player": "Rodrigo Bentancur",
+        "team": "home",
+        "card": "Yellow"
+      },
+      {
+        "minute": "21",
+        "type": "Goal",
+        "player": "Kevin Pina",
+        "team": "away",
+        "score": "0-1",
+        "description": "Direct freekick"
+      },
+      {
+        "minute": "44",
+        "type": "Goal",
+        "player": "Maxi Araújo",
+        "team": "home",
+        "score": "1-1",
+        "description": "Header"
+      },
+      {
+        "minute": "45 + 6",
+        "type": "Goal",
+        "player": "Agustín Canobbio",
+        "team": "home",
+        "score": "2-1"
+      },
+      {
+        "minute": "46",
+        "type": "Substitution",
+        "team": "away",
+        "player_in": "Deroy Duarte",
+        "player_out": "Telmo Arcanjo"
+      },
+      {
+        "minute": "58",
+        "type": "Substitution",
+        "team": "away",
+        "player_in": "Nuno da Costa",
+        "player_out": "Gilson Benchimol"
+      },
+      {
+        "minute": "58",
+        "type": "Substitution",
+        "team": "away",
+        "player_in": "Hélio Varela",
+        "player_out": "Garry Rodrigues"
+      },
+      {
+        "minute": "58",
+        "type": "Card",
+        "player": "Mathías Olivera",
+        "team": "home",
+        "card": "Yellow"
+      },
+      {
+        "minute": "61",
+        "type": "Goal",
+        "player": "Hélio Varela",
+        "team": "away",
+        "score": "2-2"
+      },
+      {
+        "minute": "70",
+        "type": "Substitution",
+        "team": "home",
+        "player_in": "Nicolás de la Cruz",
+        "player_out": "Manuel Ugarte"
+      },
+      {
+        "minute": "70",
+        "type": "Substitution",
+        "team": "home",
+        "player_in": "Darwin Núñez",
+        "player_out": "Federico Viñas"
+      },
+      {
+        "minute": "70",
+        "type": "Substitution",
+        "team": "away",
+        "player_in": "Laros Duarte",
+        "player_out": "Kevin Pina"
+      },
+      {
+        "minute": "80",
+        "type": "Substitution",
+        "team": "away",
+        "player_in": "Yannick Semedo",
+        "player_out": "Jamiro Monteiro"
+      },
+      {
+        "minute": "81",
+        "type": "Substitution",
+        "team": "home",
+        "player_in": "Brian Rodríguez",
+        "player_out": "Maxi Araújo"
+      },
+      {
+        "minute": "90 + 3",
+        "type": "Card",
+        "player": "Diney Borges",
+        "team": "away",
+        "card": "Yellow"
+      }
+    ],
+    "stats": {
+      "possession": {
+        "home": 65,
+        "away": 35
+      },
+      "expected_goals": {
+        "home": 2.32,
+        "away": 0.88
+      },
+      "shots_total": {
+        "home": 17,
+        "away": 12
+      },
+      "shots_on_target": {
+        "home": 2,
+        "away": 4
+      },
+      "big_chances": {
+        "home": 2,
+        "away": 1
+      },
+      "accurate_passes": {
+        "home": "420 (82%)",
+        "away": "205 (74%)"
+      },
+      "yellow_cards": {
+        "home": 2,
+        "away": 2
+      },
+      "corners": {
+        "home": 11,
+        "away": 4
+      },
+      "offsides": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    "source": "Fotmob",
+    "fotmob_url": "https://www.fotmob.com/matches/uruguay-vs-cape-verde/14n97e"
+  }
+}
